@@ -17,3 +17,6 @@ Adding Microsoft Identity to a project with no authentication from Scratch
             {
                 AuthenticationType = DefaultAuthenticationTypes.ApplicationCookie
             });
+
+9. To Add External Login add package Microsoft.Owin.Security.Google
+10.
